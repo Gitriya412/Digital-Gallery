@@ -1,0 +1,107 @@
+
+
+h1 {
+    font-family: "Brush Script MT", "Lucida Handwriting", cursive;
+    font-weight: bold;
+    font-size: 40px;   
+    text-align: center;
+    color: #5a3fe6;       
+}
+
+
+h2 {
+    font-family: "Merriweather", serif;
+    font-size:20px;
+     text-align:center;
+     color:rgb(62, 6, 80)
+}
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    color:#333;
+    max-width: 700px;
+    margin: 20px auto;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color:#f3f0ff ;   
+
+}
+.image-wrapper {
+    display: flex;
+    justify-content: center;     /* center the images horizontally */
+    align-items: center;
+    gap: 40px;                    /* spacing between images */
+    margin-top: 40px;
+    flex-wrap: wrap;              /* makes it responsive */
+}
+
+.image-wrapper img {
+    width: 250px;                 /* size of circle */
+    height: 250px;
+    object-fit: cover;            /* makes image stable inside circle */
+    border-radius: 50%;           /* perfect circle */
+    border: 4px solid #333;       /* optional border */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);  /* optional shadow */
+}
+.idea-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;  
+}
+
+.idea-box input {
+    padding: 10px 15px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.idea-box button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #6c63ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.idea-box button:hover {
+    background-color: #574ddf;
+}
+
+/* Header Bar */
+header {
+    width: 100%;
+    background-color: #8d6cff;    /* soft purple */
+    padding: 10px 0;               /* thin height */
+}
+
+/* Navigation */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;     /* move links to right */
+    gap: 30px;                     /* spacing between links */
+    margin: 0;
+    padding-right: 40px;           /* little spacing from right wall */
+}
+
+/* Links Style */
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.navbar ul li a:hover {
+    color: #2e135b;
+}
